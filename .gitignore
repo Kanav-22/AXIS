@@ -1,0 +1,12 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+models/*.pth
+models/*.onnx
+models/*.ckpt
+data/raw/
+data/processed/
+.DS_Store
+.vscode/
